@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antoine Bordus - Acoustique, Ingénierie Sonore & Musique</title>
+    <!-- Lien vers le fichier CSS externe -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Bandeau supérieur -->
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home" class="lang-text" data-fr="HOME" data-en="HOME">HOME</a></li>
+                <li><a href="#projects" class="lang-text" data-fr="PROJECTS" data-en="PROJECTS">PROJECTS</a></li>
+                <li><a href="#about" class="lang-text" data-fr="ABOUT" data-en="ABOUT">ABOUT</a></li>
+            </ul>
+        </nav>
+        
+        <div class="controls">
+            <!-- Tickeur FR/ENG -->
+            <button id="lang-toggle" class="toggle-btn">FR | ENG</button>
+            <!-- Tickeur Jour/Nuit -->
+            <button id="theme-toggle" class="toggle-btn">🌙 Nuit</button>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <main>
+        
+        <!-- Rubrique HOME -->
+        <section id="home">
+            <div class="hero-container">
+                <div class="hero-badge lang-text" 
+                     data-fr="M2 Acoustique & Musicologie | R&D Acoustique Virtuelle" 
+                     data-en="MSc Acoustics & Musicology | Virtual Acoustics R&D">
+                    M2 Acoustique & Musicologie | R&D Acoustique Virtuelle
+                </div>
+
+                <h1>Antoine Bordus</h1>
+                
+                <h2 class="hero-subtitle lang-text" 
+                    data-fr="Conception Sonore, Acoustique & Intégration Audiovisuelle" 
+                    data-en="Sound Design, Acoustics & Audiovisual Integration">
+                    Conception Sonore, Acoustique & Intégration Audiovisuelle
+                </h2>
+
+                <p class="hero-description lang-text" 
+                   data-fr="Issu d'un cursus combinant Mathématiques, Acoustique & Vibrations, BTS Audiovisuel et Master en Ingénierie Sonore, j'apporte une approche globale aux projets audiovisuels et scéniques. De l'étude acoustique et la modélisation (auralisation) jusqu'à la mise en œuvre technique sur site, je conçois et optimise des environnements sonores sur mesure."
+                   data-en="With a background combining mathematics, acoustics and vibrations, a vocational degree (BTS) in audiovisual studies, and a Master’s degree in sound engineering, I bring a comprehensive approach to audiovisual and stage projects. From acoustic analysis and modeling (auralization) to on-site technical implementation, I design and optimize bespoke sound environments.">
+                   Issu d'un cursus combinant Mathématiques, Acoustique & Vibrations, BTS Audiovisuel et Master en Ingénierie Sonore, j'apporte une approche globale aux projets audiovisuels et scéniques. De l'étude acoustique et la modélisation (auralisation) jusqu'à la mise en œuvre technique sur site, je conçois et optimise des environnements sonores sur mesure.
+                </p>
+
+                <!-- Signal Ondulatoire Décoratif -->
+                <div class="wave-decoration" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                </div>
+
+                <!-- 3 Piliers -->
+                <div class="pillars-grid">
+                    <div class="pillar-card">
+                        <div class="pillar-icon">🔬</div>
+                        <h3 class="lang-text" data-fr="Acoustique & R&D Scientifique" data-en="Acoustics & Scientific R&D">Acoustique & R&D Scientifique</h3>
+                        <p class="lang-text" 
+                           data-fr="Modélisation physique, auralisation 3D, étude d'impact environnemental (CadnaA), acoustique des salles et métrologie de terrain." 
+                           data-en="Physical modeling, 3D auralization, environmental noise impact (CadnaA), room acoustics, and field measurements.">
+                           Modélisation physique, auralisation 3D, étude d'impact environnemental (CadnaA), acoustique des salles et métrologie de terrain.
+                        </p>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon">🎛️</div>
+                        <h3 class="lang-text" data-fr="Ingénierie & Immersion Sonore" data-en="Sound Engineering & Immersion">Ingénierie & Immersion Sonore</h3>
+                        <p class="lang-text" 
+                           data-fr="Conception d'enceintes, interfaces utilisateur (UI/UX), audio spatialisé pour audio-guides immersifs, mixage et sonorisation live." 
+                           data-en="Speaker enclosure design, UI/UX development, spatial audio for immersive guides, live mixing, and sound reinforcement.">
+                           Conception d'enceintes, interfaces utilisateur (UI/UX), audio spatialisé pour audio-guides immersifs, mixage et sonorisation live.
+                        </p>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon">🎺</div>
+                        <h3 class="lang-text" data-fr="Culture Musicale & Psychoacoustique" data-en="Musical Background & Psychoacoustics">Culture Musicale & Psychoacoustique</h3>
+                        <p class="lang-text" 
+                           data-fr="Parcours au Conservatoire et instrumentaliste en ensembles harmoniques. Compréhension intime du timbre, de la justesse et de la perception humaine du son." 
+                           data-en="Conservatory training and active brass ensemble performer. Deep understanding of timbre, tuning, and human auditory perception.">
+                           Parcours au Conservatoire et instrumentaliste en ensembles harmoniques. Compréhension intime du timbre, de la justesse et de la perception humaine du son.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-primary lang-text" data-fr="Explorer mes Projets" data-en="Explore My Projects">Explorer mes Projets</a>
+                    <a href="#about" class="btn-secondary lang-text" data-fr="Mon Parcours Complet" data-en="Full Background">Mon Parcours Complet</a>
+                </div>
+            </div>
+        </section>
+
+       <!-- Rubrique PROJECTS -->
+        <section id="projects">
+            <h2 class="lang-text" data-fr="Mes Projets" data-en="My Projects">Mes Projets</h2>
+            
+            <div class="projects-grid">
+                <!-- Projet 0 : Stage M2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/gamelan_unity.png" alt="Aperçu du Projet Pilote de médiation Culturelle">
+                    </div> 
+
+                    <h3 class="lang-text" data-fr="Médiation culturelle autour du Gamelan Gong Kebyar (Talkartive projet Al Cor Del Gamelan)" data-en="Cultural Mediation Focusing on the Gong Kebyar Gamelan (Talkartive's “Al Cor Del Gamelan” Project)">Médiation culturelle autour du Gamelan Gong Kebyar (Talkartive projet Al Cor Del Gamelan)</h3>
+                    <p class="lang-text" 
+                       data-fr="Conception d’un dispositif de médiation culturelle audio immersive autour du gamelan balinais Gong Kebyar conservé au musée. (Talkartive)" 
+                       data-en="Design of an immersive audio-based cultural mediation tool centered on the Balinese *Gong Kebyar* gamelan held in the museum’s collection. (Talkartive)">
+                        Conception d’un dispositif de médiation culturelle audio immersive
+                        autour du gamelan balinais Gong Kebyar conservé au musée.
+                    </p>
+                        
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : NOUS Sonic, UNITY, Javascript, Acoustique, Création Sonore, Mixage Son, Gestion de projet" 
+                         data-en="Skills: NOUS Sonic, UNITY, JavaScript, Acoustics, Sound Design, Sound Mixing, Project Management">
+                         Compétences : NOUS Sonic, UNITY, Javascript, Acoustique, Création Sonore, Mixage Son, Gestion de projet 
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/pdf/doc_M2_Rapport_Final_Stage_M2.pdf" target="_blank" class="lang-text" data-fr="📄 Rapport PDF" data-en="📄 PDF Report">📄 Rapport PDF</a>
+                        <!-- <a href="assets/videos/video_Talkartive_AlCorDelGamelan.mp4" target="_blank" class="lang-text" data-fr="🎥 Démo Vidéo" data-en="🎥 Video Demo">🎥 Démo Vidéo</a> -->
+                    </div>
+                </div>
+
+                <!-- Projet 1 : Orbital Resonance -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/photo_ISS.jpg" alt="Aperçu du projet Orbital Resonance">
+                    </div> 
+
+                    <h3 class="lang-text" data-fr="Orbital Resonance" data-en="Orbital Resonance">Orbital Resonance</h3>
+                    <p class="lang-text" 
+                       data-fr="Développement du projet avec une double casquette technique et artistique. Gestion de l'interface utilisateur (UI / front-end), conception physique des caissons d'enceinte et présentation du produit." 
+                       data-en="Project development with dual technical and artistic roles. Managed the user interface (UI / front-end), physical design of the speaker enclosures, and product presentation.">
+                       Développement du projet avec une double casquette technique et artistique. Gestion de l'interface utilisateur (UI / front-end), conception physique des caissons d'enceinte et présentation du produit.
+                    </p>
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : UI/UX Design, Acoustique (Caissons), Javascript, Python, C" 
+                         data-en="Skills: UI/UX Design, Enclosure Acoustics, Javascript, Python, C">
+                         Compétences : UI/UX Design, Acoustique, Javascript, Python, C
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/pdf/doc_M2_projet_fin_etude.pdf" target="_blank" class="lang-text" data-fr="📄 Rapport PDF" data-en="📄 PDF Report">📄 Rapport PDF</a>
+                        <a href="https://youtu.be/PzQMnn6GtbU" target="_blank" rel="noopener noreferrer" class="lang-text" data-fr="🎥 Démo Vidéo (YouTube)" data-en="🎥 Video Demo (YouTube)">🎥 Démo Vidéo (YouTube)</a>                    
+                    </div>
+                </div>
+
+                <!-- Projet 2 : Talkartive -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/photo_stage_M1.jpg" alt="Aperçu du projet Talkartive">
+                    </div>
+
+                    <h3 class="lang-text" data-fr="Auralisation & Audio Immersif (Talkartive projet HeSoan)" data-en="Auralization & Immersive Audio (Talkartive HeSoan Project)">Auralisation & Audio Immersif (Talkartive projet HeSoan)</h3>
+                    <p class="lang-text" 
+                       data-fr="Étude et développement d'un audio-guide spatialisé pour la Grande Chapelle du Palais des Papes d'Avignon." 
+                       data-en="Research and development of a spatialized audio guide for the Grande Chapelle of the Palais des Papes in Avignon.">
+                       Étude et développement d'un audio-guide spatialisé pour la Grande Chapelle du Palais des Papes d'Avignon.
+                    </p>
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : UNITY, FMOD, Reaper, Acoustique Virtuelle, Signal Audio 3D, Musicologie" 
+                         data-en="Skills: UNITY, FMOD, Reaper, Virtual Acoustics, 3D Audio Signal, Musicology">
+                         Compétences : UNITY, FMOD, Reaper, Acoustique Virtuelle, Signal Audio 3D, Musicologie
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/pdf/doc_M1_stage.pdf" target="_blank" class="lang-text" data-fr="📄 Rapport PDF" data-en="📄 PDF Report">📄 Rapport PDF</a>
+                        <a href="https://youtu.be/2bQ40STEizA" target="_blank" rel="noopener noreferrer" class="lang-text" data-fr="🎥 Démo Vidéo (YouTube)" data-en="🎥 Video Demo (YouTube)">🎥 Démo Vidéo (YouTube)</a>
+                    </div>
+                </div>
+
+                <!-- Projet 3 : Projet archéoacoustique -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/photo_archeo_m1.png" alt="Aperçu du projet en archéoacoustique">
+                    </div>
+
+                    <h3 class="lang-text" data-fr="Projet en archéoacoustique" data-en="Archaeoacoustics Project">Projet en archéoacoustique</h3>
+                    <p class="lang-text" 
+                       data-fr="Étude acoustique et modélisation menée dans le cadre de l'unité d'enseignement Arts, Sciences et Technologie." 
+                       data-en="Acoustic study and modeling conducted as part of the Arts, Science, and Technology course unit.">
+                       Projet en archéoacoustique dans le cadre d'une unité d'enseignement : arts, science et Technologie.
+                    </p>
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : Sketchup, CATT-acoustic, UNITY, FMOD, Ableton, Archéoacoustique" 
+                         data-en="Skills: Sketchup, CATT-acoustic, UNITY, FMOD, Ableton, Archaeoacoustics">
+                         Compétences : CATT-acoustic, UNITY, FMOD, Ableton
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/pdf/doc_M1_projet_archeoacoustique.pdf" target="_blank" class="lang-text" data-fr="📄 Rapport PDF" data-en="📄 PDF Report">📄 Rapport PDF</a>
+                    </div>
+                </div>
+
+                <!-- Projet 4 : Article scientifique trompette -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/photo_trumpet.png" alt="Analyse des cuivres et des bois">
+                    </div>
+
+                    <h3 class="lang-text" data-fr="Analyse des cuivres, comparaison avec les bois" data-en="Brass Analysis and Woodwinds Comparison">Analyse des cuivres, comparaison avec les bois</h3>
+                    <p class="lang-text" 
+                       data-fr="Article d'analyse acoustique rédigé dans le cadre de l'unité d'enseignement Physique des instruments de musique." 
+                       data-en="Acoustic analysis paper written for the Physics of Musical Instruments course unit.">
+                       Article dans le cadre d'une unité d'enseignement : Physique des instruments de musique.
+                    </p>
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : Matlab, Traitement du signal, Acoustique instrumentale, Analyse spectrale" 
+                         data-en="Skills: Matlab, Signal Processing, Instrumental Acoustics, Spectral Analysis">
+                         Compétences : Matlab
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/pdf/doc_M1_projet_cuivre_escarguel.pdf" target="_blank" class="lang-text" data-fr="📄 Rapport PDF" data-en="📄 PDF Report">📄 Rapport PDF</a>
+                    </div>
+                </div>
+
+                <!-- Projet 5 : Orgue temple grignan -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/photo_orgue.png" alt="Prise de son de l'orgue du temple Grignan">
+                    </div>
+
+                    <h3 class="lang-text" data-fr="Prise de son stéréophonique de l’orgue du temple Grignan" data-en="Stereophonic Recording of the Grignan Temple Organ">Prise de son stéréophonique de l’orgue du temple Grignan</h3>
+                    <p class="lang-text" 
+                       data-fr="Projet de captation et de mixage réalisé dans le cadre de l'unité d'enseignement Esthétique de la prise de son." 
+                       data-en="Recording and mixing project carried out as part of the Aesthetics of Sound Recording course unit.">
+                       Projet réalisé dans le cadre d'une unité d'enseignement : Comprendre l’esthétique de la prise de son.
+                    </p>
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : Ingénierie sonore, Mix (Ableton), Prise de son stéréophonique, Acoustique des lieux de culte" 
+                         data-en="Skills: Sound Engineering, Mixing (Ableton), Stereophonic Recording, Room Acoustics">
+                         Compétences : Ingénierie sonore, Mix (Ableton)
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/pdf/doc_M1_projet_orgue_grignan.pdf" target="_blank" class="lang-text" data-fr="📄 Rapport PDF" data-en="📄 PDF Report">📄 Rapport PDF</a>
+                        <a href="assets/audios/Extract 1_-23LUFS.flac" target="_blank" class="lang-text" data-fr="🎧 Audio 1" data-en="🎧 Audio 1">🎧 Audio 1</a>
+                        <a href="assets/audios/Extract 2_-23LUFS.flac" target="_blank" class="lang-text" data-fr="🎧 Audio 2" data-en="🎧 Audio 2">🎧 Audio 2</a>
+                    </div>
+                </div>
+
+                <!-- Projet 6 : Salle de sport -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/photo_orfea.png" alt="Étude acoustique salle de sport">
+                    </div>
+
+                    <h3 class="lang-text" data-fr="Étude acoustique pour une salle de sport" data-en="Acoustic Study for a Sports Facility">Étude acoustique pour une salle de sport</h3>
+                    <p class="lang-text" 
+                       data-fr="Réalisation d'une étude acoustique opérationnelle (mesures, diagnostic et préconisations de traitement) pour une salle de sport." 
+                       data-en="Operational acoustic study (measurements, diagnostics, and treatment recommendations) for a sports facility.">
+                       Projet réalisé dans le cadre d'une étude technique professionnelle : diagnostic et mesures in situ.
+                    </p>
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : 01dB, dbTrait, Excel, Analyse de données, Acoustique du bâtiment" 
+                         data-en="Skills: 01dB, dbTrait, Excel, Data Analysis, Building Acoustics">
+                         Compétences : 01dB, dbTrait, Excel, Analyse de données
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/pdf/doc_L3_stage_orfea.pdf" target="_blank" class="lang-text" data-fr="📄 Rapport PDF" data-en="📄 PDF Report">📄 Rapport PDF</a>
+                    </div>
+                </div>
+
+                <!-- Projet 7 : Actu Apprentis -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="assets/images/actu_apprentis.png" alt="Aperçu de l'émission Actu Apprentis">
+                    </div>
+
+                    <h3 class="lang-text" 
+                        data-fr="Émission « Actu Apprentis » – Équipe son plateau & reportage" 
+                        data-en="« Actu Apprentis » TV Show – Studio & Field Sound Crew">
+                        Émission « Actu Apprentis » – Équipe son plateau & reportage
+                    </h3>
+
+                    <p class="lang-text" 
+                       data-fr="Projet de fin d'études (BTS Audiovisuel Bordeaux, 2023). Assistant son en plateau TV (installation, câblage, micros HF) et Chef opérateur son sur un reportage (prise de son terrain en autonomie)." 
+                       data-en="Graduation project (BTS Audiovisuel Bordeaux, 2023). Studio Sound Assistant (rigging, patching, wireless mics) and Production Sound Mixer on a field report (autonomous location sound recording).">
+                       Projet de fin d'études (BTS Audiovisuel Bordeaux, 2023). Assistant son en plateau TV (installation, câblage, micros HF) et Chef opérateur son sur un reportage (prise de son terrain en autonomie).
+                    </p>
+
+                    <div class="skills lang-text" 
+                         data-fr="Compétences : Prise de son plateau, Reportage ENG, Micros HF, Régie son, Mixage antenne" 
+                         data-en="Skills: Studio Sound Recording, ENG Field Recording, Wireless Mics, Sound Control Room, Broadcast Mixing">
+                         Compétences : Prise de son plateau, Reportage ENG, Micros HF, Régie son, Mixage antenne
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://youtu.be/OSkcpWaWwko" target="_blank" rel="noopener noreferrer" class="lang-text" data-fr="▶️ Voir l'émission (YouTube)" data-en="▶️ Watch Show (YouTube)">▶️ Voir l'émission (YouTube)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rubrique ABOUT avec FRISE CHRONOLOGIQUE -->
+        <section id="about">
+            <div class="about-container">
+                <h2 class="section-title lang-text" data-fr="Mon Parcours Académique" data-en="Academic Background">Mon Parcours Académique</h2>
+                <p class="about-intro lang-text" 
+                   data-fr="Une formation pluridisciplinaire alliant mathématiques fondamentales, ingénierie sonore, physique acoustique et formation musicale." 
+                   data-en="A multidisciplinary background bridging fundamental mathematics, sound engineering, physical acoustics, and musical training.">
+                   Une formation pluridisciplinaire alliant mathématiques fondamentales, ingénierie sonore, physique acoustique et formation musicale.
+                </p>
+
+                <!-- Frise Chronologique (Plus récent en haut -> Plus ancien en bas) -->
+                <div class="timeline">
+                    
+                    <!-- 1. Master (2024 - 2026) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Sept. 2024 - Sept. 2026</div>
+                        <div class="timeline-content">
+                            <h3 class="lang-text" data-fr="Master Acoustique & Musicologie" data-en="Master's Degree in Acoustics & Musicology">Master Acoustique & Musicologie</h3>
+                            <h4 class="timeline-institution">Aix-Marseille Université</h4>
+                            <p class="lang-text" 
+                               data-fr="Parcours Ingénierie & Conception Sonore. Spécialisation en traitement du signal audio, auralisation, audio spatialisé et acoustique physique." 
+                               data-en="Sound Engineering & Design track. Specialization in audio signal processing, auralization, spatial audio, and physical acoustics.">
+                               Parcours Ingénierie & Conception Sonore. Spécialisation en traitement du signal audio, auralisation, audio spatialisé et acoustique physique.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2. Licence Pro (2023 - 2024) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Sept. 2023 - Juin 2024</div>
+                        <div class="timeline-content">
+                            <h3 class="lang-text" data-fr="Licence Professionnelle Acoustique & Vibrations" data-en="Professional Bachelor's Degree in Acoustics & Vibrations">Licence Professionnelle Acoustique & Vibrations</h3>
+                            <h4 class="timeline-institution">Université de Montpellier</h4>
+                            <p class="lang-text" 
+                               data-fr="Acoustique du bâtiment, acoustique de l'environnement, métrologie de terrain, acoustique industrielle et traitement de données (CadnaA)." 
+                               data-en="Building acoustics, environmental noise control, field measurement protocols, industrial acoustics, and noise mapping (CadnaA).">
+                               Acoustique du bâtiment, acoustique de l'environnement, métrologie de terrain, acoustique industrielle et traitement de données (CadnaA).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 3. BTS Audiovisuel (2021 - 2023) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Sept. 2021 - Juillet 2023</div>
+                        <div class="timeline-content">
+                            <h3 class="lang-text" data-fr="BTS Audiovisuel — Option Métiers du Son" data-en="Higher National Diploma (BTS) in Audiovisual — Sound Engineering">BTS Audiovisuel — Option Métiers du Son</h3>
+                            <h4 class="timeline-institution">Ensemble Scolaire Saint-Genès La Salle — Bordeaux</h4>
+                            <p class="lang-text" 
+                               data-fr="Techniques d'enregistrement, mixage live (façade/retour), captation sonore de plateau, montage audio/vidéo et gestion de régie." 
+                               data-en="Recording techniques, live sound mixing, studio audio capture, audio/video editing, and live stage management.">
+                               Techniques d'enregistrement, mixage live (façade/retour), captation sonore de plateau, montage audio/vidéo et gestion de régie.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 4. L2 Mathématiques (2019 - 2021) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Sept. 2019 - Juin 2021</div>
+                        <div class="timeline-content">
+                            <h3 class="lang-text" data-fr="Licence 2 Mathématiques" data-en="Undergraduate Degree (L2) in Mathematics">Licence 2 Mathématiques</h3>
+                            <h4 class="timeline-institution">Université de Montpellier</h4>
+                            <p class="lang-text" 
+                               data-fr="Solides bases scientifiques : analyse numérique, algèbre linéaire, équations différentielles et modélisation appliquée." 
+                               data-en="Strong scientific foundation: numerical analysis, linear algebra, differential equations, and applied mathematical modeling.">
+                               Solides bases scientifiques : analyse numérique, algèbre linéaire, équations différentielles et modélisation appliquée.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 5. Conservatoire (2019 - 2021) -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Sept. 2011 - Juin 2021</div>
+                        <div class="timeline-content">
+                            <h3 class="lang-text" data-fr="Formation Musicale & Instrumentaliste" data-en="Musical Training & Instrumental Performance">Formation Musicale & Instrumentaliste</h3>
+                            <h4 class="timeline-institution">Cité des Arts — Conservatoire à Rayonnement Régional de Montpellier 3M</h4>
+                            <h4 class="timeline-institution">Conservatoire Maurice Ravel Pays Basque — Iparraldeko Kontserbatorioa</h4>
+
+                            <p class="lang-text" 
+                               data-fr="Pratique instrumentale avancée, formation musicale théorique, travail de timbre, d'harmonie et d'interprétation en ensemble." 
+                               data-en="Advanced instrumental performance, music theory, ear training, timbre analysis, and brass ensemble playing.">
+                               Pratique instrumentale avancée, formation musicale théorique, travail de timbre, d'harmonie et d'interprétation en ensemble.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Bandeau inférieur -->
+    <footer>
+        <div class="social-links">
+            <a href="mailto:antoine.bordus@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/antoine-bordus-9b5547214" target="_blank">LinkedIn</a>
+            <a href="#" target="_blank">GitHub</a>
+        </div>
+        <div class="copyright">
+            Copyright &copy; 2026 Antoine Bordus. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+</body>
+</html>
